@@ -21,9 +21,10 @@ class AssistantActivity : AppCompatActivity() {
 
     private val projectionLauncher =
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { res ->
-            if (res.resultCode == Activity.RESULT_OK && res.data != null) {
-                startFloatingWithProjection(res.resultCode, res.data)
-            } else {
+                        val data: Intent? = res.data
+            if (res.resultCode == Activity.RESULT_OK && data != null) {
+                startFloatingWithProjection(res.resultCode, data)
+
                 statusTv?.text = "Screen capture permission cancelled."
             }
         }
