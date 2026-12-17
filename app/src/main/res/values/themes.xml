@@ -1,0 +1,5 @@
+<resources>
+    <style name="AuroXTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF8F2</item>
+    </style>
+</resources>
